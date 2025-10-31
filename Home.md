@@ -1,3 +1,3 @@
 Welcome to the postie wiki!
 
-[[User Guide]]
+[Command-line Reference](docs/command-reference.md)
