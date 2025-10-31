@@ -1,5 +1,3 @@
-# Postie Command Reference
-
 Complete reference for all Postie CLI commands with examples and detailed explanations.
 
 ## Table of Contents
